@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', monospace;
+        }
+        
+        body {
+            background-color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .calculator-container {
+            background-color: #ffffff;
+            width: 320px;
+            padding: 30px;
+            border-radius: 0;
+            box-shadow: 0 0 0 1px #7f8c8d;
+        }
+        
+        .title {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .instruction {
+            color: #34495e;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1rem;
+            line-height: 1.4;
+        }
+        
+        .display-box {
+            background-color: #ecf0f1;
+            border: 2px solid #bdc3c7;
+            border-radius: 0;
+            padding: 25px 20px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .display-label {
+            color: #7f8c8d;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .display-value {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            font-weight: 600;
+            min-height: 50px;
+        }
+        
+        .calculate-button {
+            background-color: #2c3e50;
+            color: #ffffff;
+            border: none;
+            border-radius: 0;
+            width: 100%;
+            padding: 18px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            letter-spacing: 1px;
+            transition: background-color 0.2s;
+        }
+        
+        .calculate-button:hover {
+            background-color: #34495e;
+        }
+        
+        .calculate-button:active {
+            background-color: #1a252f;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator-container">
+        <h1 class="title">less basic multiplication calculator</h1>
+        
+        <p class="instruction">
+            Click the button to display the product of two numbers.
+        </p>
+        
+        <form class="form-group">
+			<label>Enter 1st Number:</label>
+	          	<input type="number" id="num1" class="form-control" placeholder="input any number 0 to 100" step="any">
+	        <br>
+	    	<label>Enter 2nd Number: </label>
+	            <input type="number" id="num2" class="form-control" placeholder="input any decimal number from 0 to 100" step="any">
+	        <br>
+
+			<button type="button" onclick="displayMe()" >Display</button>
+		</form>
+    </div>
+
+    <script>
+				function displayMe(){
+				let num_1 =  document.getElementById("num1").value; //any number data from 0 to 100
+				let num_2 =  document.getElementById("num2").value; //any decimal number from 0 to 100
+				let diff = num_2 - num_1; /*use an operator to get the difference 
+									of num_1 and num_2 and display output
+									once the button below is clicked
+								  */
+				window.alert('The difference of two numbers is : ' + diff);
+				}
+			</script>
+
+
+	<br><br>
+
+
+	</div>
+</body>
+</html>
